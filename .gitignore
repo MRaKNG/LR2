@@ -1,0 +1,35 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Release]/
+[Releases]/
+x64/
+x86/
+build/
+bin/
+obj/
+
+# Visual Studio cache/options directory
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Roslyn cache directories
+.cxr/
+.vs-diagnostics/
+
+# MSBuild File Tracking Log Files
+*.tlog
+
+# Log files
+*.log
+
+# Diagnostic Report Files
+*.dmp
+*.rp
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
